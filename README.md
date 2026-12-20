@@ -12,4 +12,4 @@ Armazenamento no aparelho
 O app guarda localmente até cinco domínios recentes para mostrar o histórico. Você pode apagá-los em “Limpar”. O histórico não é enviado para servidores do Site Seguro.
 As práticas dos serviços externos são regidas pelas políticas de seus respectivos responsáveis.
 
-O app protege usuários contra golpes e phishing analisando URLs em tempo real. Verifica a idade do domínio, certificado SSL, DNS e redirecionamentos, gerando uma nota de risco (0-100). Permite compartilhar links diretamente de outros apps para verificação ágil, prevenindo fraudes digitais.
+O app ajuda os usuários contra golpes e phishing analisando URLs em tempo real. Verifica a idade do domínio, certificado SSL, DNS e redirecionamentos, gerando uma nota de risco (0-100). Permite compartilhar links diretamente de outros apps para verificação ágil, prevenindo fraudes digitais.
