@@ -1,9 +1,30 @@
-O Site Seguro não exige cadastro ou login e não mantém servidores próprios para coletar ou armazenar seus dados.
+# Política de Privacidade e Termos de Uso - SiteSeguro
 
-As análises são iniciadas no seu telefone. Para executá-las, o domínio ou endereço informado é enviado diretamente aos serviços abaixo; esses serviços podem receber dados técnicos da conexão, como o endereço IP, conforme suas próprias políticas.
+**Última atualização:** Outubro de 2024
 
-Site analisado: consulta de certificado HTTPS e redirecionamentos.
-Registro.br RDAP (domínios .br) e RDAP.org (outros domínios): consulta da data de registro.
-Google Public DNS: consulta de registros DNS/SPF.
-Google Mobile Ads SDK: o app está configurado com anúncios de teste. O Google pode tratar dados técnicos e relacionados a anúncios conforme sua política de privacidade.
-Armazenamento no aparelho O app guarda localmente até cinco domínios recentes para mostrar o histórico. Você pode apagá-los em “Limpar”. O histórico não é enviado para servidores do Site Seguro. As práticas dos serviços externos são regidas pelas políticas de seus respectivos responsáveis.
+O aplicativo **SiteSeguro** ("Aplicativo") foi desenvolvido como uma ferramenta auxiliar e informativa para análise de segurança de domínios e URLs. Esta Política de Privacidade descreve como suas informações são tratadas ao utilizar o Aplicativo.
+
+---
+
+## 1. Coleta e Armazenamento de Dados
+* **Dados Pessoais:** O **SiteSeguro** não coleta, solicita ou armazena nenhum dado pessoal identificável dos usuários (como nome, e-mail, telefone ou documentos).
+* **Histórico de Consultas:** O histórico de domínios pesquisados é armazenado **exclusivamente de forma local** no dispositivo do usuário (utilizando armazenamento interno do aparelho via DataStore) e pode ser apagado pelo usuário a qualquer momento. Nenhum dado de histórico é enviado para servidores próprios do desenvolvedor.
+* **Consultas de Rede:** Para realizar as análises, o Aplicativo realiza consultas públicas e automatizadas em tempo real (como RDAP, verificação SSL, DNS do Google e padrões de segurança). Nenhum dado de navegação ou consulta é utilizado para rastreamento pessoal.
+
+## 2. Anúncios e Serviços de Terceiros (Google AdMob)
+O Aplicativo exibe anúncios fornecidos pelo **Google AdMob** para fins de monetização. O Google AdMob pode utilizar identificadores de publicidade do dispositivo e cookies para exibir anúncios relevantes. Para mais detalhes sobre como o Google gerencia esses dados, consulte a [Política de Privacidade do Google](https://policies.google.com/privacy).
+
+## 3. Isenção de Responsabilidade (Disclaimer Jurídico)
+Ao utilizar o **SiteSeguro**, você concorda expressamente com os seguintes termos:
+* **Caráter Informativo:** O Aplicativo fornece **apenas análises automatizadas, heurísticas e informativas** com base em dados públicos da internet. O "Score de Segurança" e os diagnósticos apresentados são estimativas probabilísticas e **não constituem uma certificação oficial**, garantia de segurança ou endosso de qualquer site.
+* **Ausência de Garantia:** O desenvolvedor do SiteSeguro **não garante** a exatidão, atualidade ou integridade absoluta das informações fornecidas pelas análises. A internet é dinâmica e novos golpes ou vulnerabilidades surgem constantemente.
+* **Isenção de Danos:** O desenvolvedor **não se responsabiliza** por quaisquer danos diretos, indiretos, incidentais, perdas financeiras, fraudes, cliques em links maliciosos, compras ou transações realizadas pelos usuários em sites analisados pelo Aplicativo. O julgamento final e a responsabilidade pelo acesso a qualquer endereço da web são exclusivamente do usuário.
+
+## 4. Consentimento e Uso
+O uso contínuo do **SiteSeguro** implica na concordância integral com esta Política de Privacidade e com os termos de isenção de responsabilidade descritos acima.
+
+## 5. Alterações nesta Política
+Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos a revisão regular desta página para quaisquer alterações.
+
+## 6. Contato
+Caso tenha dúvidas ou sugestões sobre esta Política de Privacidade, entre em contato através do e-mail do desenvolvedor cadastrado na Google Play Store.
